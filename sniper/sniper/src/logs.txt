@@ -1,0 +1,6 @@
+Found Ownerless group : 33347921
+Found Ownerless group : 35219463
+Found Ownerless group : 4612965
+Found Ownerless group : 12750224
+Found Ownerless group : 5665297
+Found Ownerless group : 15454465 - Claim status: False - Exception: Fetch() got an unexpected keyword argument 'method'
